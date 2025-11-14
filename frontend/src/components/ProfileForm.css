@@ -1,0 +1,96 @@
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e87722, #0c2340, #e87722);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.profile-form {
+  background: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 4px 25px rgba(12, 35, 64, 0.1);
+  width: 380px;
+  text-align: center;
+  border-top: 6px solid #e87722;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.profile-form:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 35px rgba(12, 35, 64, 0.25);
+}
+
+.profile-logo {
+  height: 60px;
+  width: auto;
+  margin-bottom: 1.2rem;
+}
+
+.profile-form h2 {
+  color: #0c2340;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #4a4a4a;
+  font-size: 0.9rem;
+  margin-bottom: 1.8rem;
+}
+
+.profile-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.profile-form input {
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #cfcfcf;
+  outline: none;
+  font-size: 0.95rem;
+  color: #0c2340;
+  background: #fafafa;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.profile-form input:focus {
+  border-color: #e87722;
+  box-shadow: 0 0 0 3px rgba(232, 119, 34, 0.15);
+}
+
+.profile-form button {
+  background: #e87722;
+  border: none;
+  color: #fff;
+  padding: 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.profile-form button:hover {
+  background: #f08a3f;
+  transform: scale(1.02);
+}

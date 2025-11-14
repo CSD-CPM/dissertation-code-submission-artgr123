@@ -1,0 +1,124 @@
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.landing-page {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e87722, #0c2340, #e87722);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+  overflow: hidden;
+  position: relative;
+  font-family: "Inter", sans-serif;
+}
+
+.landing-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease forwards;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.landing-card {
+  text-align: center;
+  background: #ffffff;
+  padding: 3rem 2.5rem;
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(12, 35, 64, 0.15);
+  max-width: 650px;
+  width: 90%;
+  border-top: 6px solid #e87722;
+}
+
+.landing-logo {
+  height: 70px;
+  width: auto;
+  margin-bottom: 1rem;
+}
+
+.app-title {
+  color: #0c2340;
+  font-weight: 800;
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.tagline {
+  color: #333;
+  font-size: 1.05rem;
+  margin-bottom: 1.8rem;
+  line-height: 1.6;
+}
+
+.highlight-box {
+  background: #0c2340;
+  color: #fff;
+  border-radius: 12px;
+  padding: 0.7rem 1.2rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  box-shadow: 0 3px 10px rgba(12, 35, 64, 0.2);
+}
+
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.landing-buttons button {
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-size: 1rem;
+}
+
+.login-btn {
+  background: #0c2340;
+  color: #ffffff;
+  border: 2px solid #0c2340;
+}
+
+.login-btn:hover {
+  background: #ffffff;
+  color: #0c2340;
+}
+
+.signup-btn {
+  background: #e87722;
+  color: #ffffff;
+}
+
